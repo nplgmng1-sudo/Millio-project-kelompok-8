@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Views\Admin\FormKelolaKomoditas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Admin\FormKelolaUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Admin\FormLaporanAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Admin\FormTambahEditUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormDashboardAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormDashboardOperator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormLupaPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Operator\FormEditTransaksi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Operator\FormInputTransaksi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Operator\FormKelolaMesin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Operator\FormKelolaPelanggan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Operator\FormLaporanOperator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Operator\FormLihatHarga.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
